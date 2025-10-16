@@ -1,4 +1,5 @@
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
+
 export function Inventory() {
   useDocumentTitle('Inventario');
   return (

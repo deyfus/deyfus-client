@@ -13,11 +13,8 @@ export function AppRoutes() {
   return (
     <Routes>
       <Route element={<MainLayout />}>
-        
         {/* 🏠 Inicio / Dashboard */}
         <Route index element={<Dashboard />} />
-        {/* ❌ ELIMINA ESTA LÍNEA - ES DUPLICADO */}
-        {/* <Route path="dashboard" element={<Dashboard />} /> */}
 
         {/* 🛍️ Productos */}
         <Route path="products">
@@ -39,7 +36,6 @@ export function AppRoutes() {
 
         {/* ⚙️ Configuración */}
         <Route path="settings" element={<Settings />} />
-        
       </Route>
     </Routes>
   );

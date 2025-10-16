@@ -1,6 +1,7 @@
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
+
 export function Branches() {
-  useDocumentTitle('Inventario');
+  useDocumentTitle('Sucursales');
   return (
     <div>
       <h1 className="text-2xl sm:text-3xl font-bold text-[#2D3748]">Sucursales</h1>

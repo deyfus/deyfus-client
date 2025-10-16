@@ -1,4 +1,5 @@
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
+
 export function Finance() {
   useDocumentTitle('Finanzas');
   return (

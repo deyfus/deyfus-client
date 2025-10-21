@@ -1,12 +1,9 @@
-import { BrowserRouter as Router } from 'react-router-dom';
-import { AppRoutes } from './routes/AppRoutes';
+// ...código existente...
+import AppRoutes from "@/routes/AppRoutes"
 
 function App() {
-  return (
-    <Router>
-      <AppRoutes />
-    </Router>
-  );
+  return <AppRoutes />
 }
 
-export default App;
+export default App
+// ...código existente...
